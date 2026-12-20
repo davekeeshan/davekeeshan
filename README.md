@@ -16,4 +16,9 @@ Most of my public work is open-source verification tooling and simulator fixes.
 - [xezim](https://github.com/aionhw/xezim/pulls?q=author%3Adavekeeshan): VPI, elaboration and VHDL interop fixes
 - Also cocotb, PeakRDL, PeakRDL-regblock-vhdl, openFPGALoader, PyFPGA, myhdl, and Spack packages for EDA tools
 
+## Blender
+
+- [blender-import-lwo](https://github.com/nangtani/blender-import-lwo): LightWave importer for Blender (maintainer)
+- [blender-addon-tester](https://github.com/nangtani/blender-addon-tester): pytest harness for Blender add-ons across versions, on [PyPI](https://pypi.org/project/blender-addon-tester/)
+
 [LinkedIn](https://www.linkedin.com/in/davekeeshan/)
